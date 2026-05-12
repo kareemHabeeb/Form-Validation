@@ -1,0 +1,127 @@
+.whole {
+  width: 100%;
+  height: 12vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid rgb(231, 230, 230);
+  z-index: 10;
+  position: sticky;
+  top: 0;
+}
+
+.semiwhole {
+  width: 95%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.groccerynav {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+
+  .navspan {
+    width: 15%;
+    height: 100%;
+    color: rgb(75, 121, 6);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    font-style: italic;
+    font-size: 34px;
+  }
+
+  p {
+    width: 8%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+  }
+
+  button {
+    width: 8%;
+    height: 40%;
+    background: #58e221;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+  }
+
+  .btn {
+    width: 8%;
+    height: 40%;
+    background: #e05413;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+  }
+
+  ul {
+    width: 40%;
+    height: 50%;
+    font-size: 18px;
+    align-items: center;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+
+    input {
+      width: 90%;
+      height: 70%;
+      font-size: 14px;
+      padding: 10px;
+      background: gainsboro;
+      border: none;
+      outline: none;
+      border-radius: px;
+    }
+
+    div {
+      width: 14%;
+      height: 70%;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      background: #e05413;
+      border-radius: 0px 8px 8px 0px;
+      font-size: 14px;
+      padding: 10px;
+      color: white;
+      font-weight: bold;
+    }
+  }
+}
+
+.mg1 {
+  object-fit: contain;
+}
+
+.cartHolder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  span {
+    height: 18px;
+    width: 18px;
+    background: red;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    bottom: -7px;
+    right: -10px;
+    font-size: 14px;
+  }
+}
